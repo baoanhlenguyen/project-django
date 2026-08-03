@@ -588,6 +588,6 @@ def excel(report_id, year_start, year_end):
 
     bang_doanh_nghiep_join = bang_doanh_nghiep_join[bang_doanh_nghiep_join["Doanh nghiệp"] != "(*): Đây là phí bảo hiểm sau khi đã trừ hoàn, giảm phí"]
 
-    bang_doanh_nghiep_join.to_csv("raw1.csv")
+
     return(bang_doanh_nghiep_join, bang_nghiep_vu_join)
     

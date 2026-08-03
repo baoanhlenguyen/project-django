@@ -19,7 +19,7 @@ def eda(  bang_btbhg,
     bang_phibhg_dn,
     bang_phibhg_nv,
     reports_id):
-    bang_phibhg_dn.to_csv("raw3.csv")
+  
     def chuan_hoa_text(series):
         return (
             series
@@ -199,7 +199,7 @@ def eda(  bang_btbhg,
         ignore_index=True
     )
 
-    bang_btbhg_xuat.to_excel("btbhg.xlsx", index=False)
+  
 
 
 
@@ -421,7 +421,6 @@ def eda(  bang_btbhg,
         aggfunc="sum"
     ).sort_index()
 
-    bang_plot_btbhg_nv.to_excel("tong_btbhg_12_nghiep_vu_lineplot.xlsx")
 
     plt.figure(figsize=(13, 7))
 
